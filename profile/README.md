@@ -7,10 +7,11 @@ BepInEx 5 mods. Install them through NOMM (Nuclear Option Mod Manager), or downl
 | Mod | What it does |
 |---|---|
 | [NO-RevokerECR](https://github.com/GeraldHofbauerWeb/NO-RevokerECR) | Adds the EA-12 Revoker ECR, an electronic warfare and SEAD variant of the FS-12 with jammer pods, better sensors and anti-radiation missiles, available at rank 4. The FS-12 itself stays unchanged. |
+| [NO-AH90](https://github.com/GeraldHofbauerWeb/NO-AH90) | Adds the AH-90 Imp, an attack variant of the UH-90 Ibis with a chin turret, a 24-round AGM-48 launcher in the weapon bay, radar ECM and more pylon options, available at rank 3. The UH-90 itself stays unchanged. There is no release yet. |
 | [NO-Callouts](https://github.com/GeraldHofbauerWeb/NO-Callouts) | Your side's AI aircraft call their missile shots and kills in the chat (`FOX 3`, `SPLASH`), and your AI Medusa reports new enemy contacts with BRAA. Type `picture` and it lists every bandit your side can see. |
 | [NO-TargetArrowFix](https://github.com/GeraldHofbauerWeb/NO-TargetArrowFix) | The HUD arrow for an off-screen target sits on the side you need to turn to, also when the target is behind you. |
 
-Seb designed the EA-12 and the callout format and tested both in game.
+Seb designed the EA-12, the AH-90 and the callout format and tested all three in game.
 
 ## Minecraft
 
