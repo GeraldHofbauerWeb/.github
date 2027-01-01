@@ -1,4 +1,4 @@
-Mods and tools for Nuclear Option and Minecraft, a backup tool for AMP game servers, and dark themes for TeamSpeak 3 and Craft CMS. Made by [Gerald Hofbauer](https://geraldhofbauer.net) in Austria.
+Mods and tools for Nuclear Option and Minecraft, a backup tool for AMP game servers, and dark themes for TeamSpeak 3 and Craft CMS.
 
 ## Nuclear Option
 
